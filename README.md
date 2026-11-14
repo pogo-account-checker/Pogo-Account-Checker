@@ -5,6 +5,7 @@ Pogo Account Checker (PAC) is an Android app that checks if Pokémon Go PTC acco
 ## Requirements
 * Rooted Android device with Android 5.0 or higher and the language set to english.
 * Pokémon Go installed.
+* One or more proxies
 ## Setup
 ### Rooting
 1. Ensure your phone has an unlocked bootloader and is able to support root. [LineageOS](https://lineageos.org/) is a good place to start for a custom ROM and they have good installation instruction for each device.
@@ -13,6 +14,8 @@ Pogo Account Checker (PAC) is an Android app that checks if Pokémon Go PTC acco
 You can get the APK [here](https://github.com/pogo-account-checker/Pogo-Account-Checker/blob/master/apk/PAC.apk).
 ### Disable Magisk superuser popup
 The superuser popup may interfere with the text recognition from PAC. Therefore, it is recommended to disable this popup by setting `Superuser Notification` to None in the Magisk settings.
+### Proxies
+Proxies are required. You must provide a file with one or more proxies formatted as `host:port:username:password`.
 ## Checking accounts
 First you have to put your PTC accounts in a `.txt` file, username and password should be seperated by a delimiter of choice. The delimiter can be chosen in the settings menu. Make sure to place each account on a new line. `.txt` file example:
 ```txt
